@@ -53,3 +53,14 @@ git push -u origin main
 ~~~
 
 Troque a URL pela do seu repositório. Não foi incluída uma licença.
+
+## Triagem de e-mail
+
+O arquivo `email_risk_checker.py` faz uma checagem passiva do formato, de uma pequena lista local de domínios descartáveis e dos registros DNS ligados à entrega de e-mail. Exemplo:
+
+~~~powershell
+python .\email_risk_checker.py pessoa@exemplo.com
+python .\email_risk_checker.py pessoa@exemplo.com --json resultado.json
+~~~
+
+A ferramenta não verifica a existência da caixa postal, não identifica quem controla o endereço e não envia mensagens. A lista de domínios descartáveis é apenas um ponto de partida e precisa ser mantida pelo usuário. Um domínio com MX pode ainda ser usado para um endereço falso ou inexistente.
