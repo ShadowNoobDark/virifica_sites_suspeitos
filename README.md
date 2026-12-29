@@ -13,7 +13,7 @@ O resultado é uma lista de sinais heurísticos, não um veredito. Um domínio n
 ## Instalação no PowerShell
 
 ~~~powershell
-cd "C:\Users\darkn\OneDrive\Documentos\New project 2\site_suspeito_checker"
+
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
